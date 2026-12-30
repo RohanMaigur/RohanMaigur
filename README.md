@@ -87,8 +87,16 @@
 ## 📊 GitHub Dashboard
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RohanMaigur&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=a78bfa&icon_color=38bdf8" alt="GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=RohanMaigur&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=38bdf8&currStreakLabel=a78bfa" alt="GitHub Streak" />
+
+[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRohanMaigur&query=%24.public_repos&label=Public%20Repos&color=6d28d9&style=for-the-badge&logo=github]
+[https://img.shields.io/github/followers/RohanMaigur?style=for-the-badge&color=0ea5e9&logo=github]
+[https://img.shields.io/github/stars/RohanMaigur?style=for-the-badge&color=a78bfa&logo=github]
+
+<br/><br/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=RohanMaigur&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=38bdf8&currStreakLabel=a78bfa" alt="GitHub Streak" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RohanMaigur&theme=tokyonight" alt="Repos Per Language" />
+
 </div>
 
 <div align="center">
